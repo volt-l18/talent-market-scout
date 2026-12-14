@@ -7,7 +7,7 @@ from langchain_core.language_models.chat_models import BaseChatModel
 from talent_market_scout.config import Settings
 
 DEFAULT_MODELS: dict[str, str] = {
-    "gemini": "gemini-2.5-flash",
+    "gemini": "gemini-3.5-flash-lite",
     "openai": "gpt-4o-mini",
     "anthropic": "claude-3-5-sonnet-latest",
 }

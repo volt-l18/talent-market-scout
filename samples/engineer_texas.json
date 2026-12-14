@@ -1,0 +1,157 @@
+{
+  "role": "Engineer",
+  "location": "Texas",
+  "summary": "The talent market for Engineers in Texas shows moderate activity with 30 total postings and 100.0 percent salary disclosure. Median compensation sits at $160,361 USD annually, anchored heavily by top employers like Elastic.",
+  "demand": {
+    "total_postings": 30,
+    "recent_7d_count": 8,
+    "recent_30d_count": 30,
+    "top_employers": [
+      [
+        "Elastic",
+        9
+      ],
+      [
+        "Oracle Corporation",
+        3
+      ],
+      [
+        "Procore",
+        3
+      ],
+      [
+        "IBM",
+        2
+      ],
+      [
+        "Jobot",
+        2
+      ]
+    ]
+  },
+  "compensation": {
+    "currency": "USD",
+    "period": "annual",
+    "sample_size": 30,
+    "total_postings": 30,
+    "disclosure_share_pct": 100.0,
+    "min_salary": 96039.0,
+    "p25_salary": 126352.0,
+    "median_salary": 160361.0,
+    "p75_salary": 198415.0,
+    "max_salary": 230000.0
+  },
+  "top_skills": [
+    {
+      "skill": "Elasticsearch",
+      "posting_count": 9,
+      "share_pct": 30.0
+    },
+    {
+      "skill": "C++",
+      "posting_count": 5,
+      "share_pct": 16.7
+    },
+    {
+      "skill": "Linux",
+      "posting_count": 4,
+      "share_pct": 13.3
+    },
+    {
+      "skill": "Python",
+      "posting_count": 4,
+      "share_pct": 13.3
+    },
+    {
+      "skill": "Dbt",
+      "posting_count": 2,
+      "share_pct": 6.7
+    },
+    {
+      "skill": "5G",
+      "posting_count": 2,
+      "share_pct": 6.7
+    },
+    {
+      "skill": "4G",
+      "posting_count": 2,
+      "share_pct": 6.7
+    },
+    {
+      "skill": "Lucene",
+      "posting_count": 2,
+      "share_pct": 6.7
+    },
+    {
+      "skill": "TypeScript",
+      "posting_count": 1,
+      "share_pct": 3.3
+    },
+    {
+      "skill": "Rust",
+      "posting_count": 1,
+      "share_pct": 3.3
+    },
+    {
+      "skill": "Ruby",
+      "posting_count": 1,
+      "share_pct": 3.3
+    },
+    {
+      "skill": "Google Cloud (GCP)",
+      "posting_count": 1,
+      "share_pct": 3.3
+    }
+  ],
+  "insights": [
+    {
+      "claim": "Elastic leads hiring demand significantly with 9 active postings.",
+      "evidence_count": 9,
+      "confidence": "Medium",
+      "rationale": "Evidence count is between 8 and 19 postings."
+    },
+    {
+      "claim": "Elasticsearch is the most requested skill, appearing in 30.0 percent of postings.",
+      "evidence_count": 9,
+      "confidence": "Medium",
+      "rationale": "Evidence count is between 8 and 19 postings."
+    },
+    {
+      "claim": "C++ is required in 5 postings, establishing it as a core language requirement alongside Linux and Python.",
+      "evidence_count": 5,
+      "confidence": "Low",
+      "rationale": "Evidence count is under 8 postings."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Engineer",
+    "salary_band": "$126,352 - $198,415 USD annual",
+    "top_skills_to_lead_with": [
+      "Elasticsearch",
+      "C++",
+      "Linux",
+      "Python"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "Moderate posting volume with concentrated demand from key employers like Elastic creates a competitive hiring environment."
+  },
+  "run_notes": {
+    "questions_asked": [
+      "What specific type of engineering role are you hiring for (e.g., Software, Mechanical, Civil)?",
+      "Which city or metro area in Texas should we target?"
+    ],
+    "answers_given": [
+      "Software Engineer",
+      "Austin, Texas"
+    ],
+    "postings_analysed": 30,
+    "search_retries_used": 0,
+    "api_warnings": [],
+    "assumptions": [
+      "Salary disclosure is 100 percent based on 30 disclosed postings out of 30 total postings.",
+      "Sample size is moderate at 30 total postings."
+    ]
+  }
+}

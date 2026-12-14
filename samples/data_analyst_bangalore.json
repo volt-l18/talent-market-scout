@@ -1,0 +1,153 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "The Data Analyst talent market in Bangalore shows steady engagement with 49 total postings and 18 postings recorded in the last 7 days. Compensation data is drawn from a thin sample of 4 postings reflecting an 8.2 percent salary disclosure share.",
+  "demand": {
+    "total_postings": 49,
+    "recent_7d_count": 18,
+    "recent_30d_count": 48,
+    "top_employers": [
+      [
+        "Eurofins GSC IT DC",
+        3
+      ],
+      [
+        "Smiths Detection",
+        2
+      ],
+      [
+        "Target",
+        2
+      ],
+      [
+        "Euromonitor",
+        2
+      ],
+      [
+        "BlackRock",
+        2
+      ]
+    ]
+  },
+  "compensation": {
+    "currency": "INR",
+    "period": "annual",
+    "sample_size": 4,
+    "total_postings": 49,
+    "disclosure_share_pct": 8.2,
+    "min_salary": 600000.0,
+    "p25_salary": 1237500.0,
+    "median_salary": 1525000.0,
+    "p75_salary": 1687500.0,
+    "max_salary": 1950000.0
+  },
+  "top_skills": [
+    {
+      "skill": "SQL",
+      "posting_count": 5,
+      "share_pct": 10.2
+    },
+    {
+      "skill": "Business Intelligence",
+      "posting_count": 5,
+      "share_pct": 10.2
+    },
+    {
+      "skill": "Data Science",
+      "posting_count": 4,
+      "share_pct": 8.2
+    },
+    {
+      "skill": "Artificial Intelligence",
+      "posting_count": 3,
+      "share_pct": 6.1
+    },
+    {
+      "skill": "Power BI",
+      "posting_count": 2,
+      "share_pct": 4.1
+    },
+    {
+      "skill": "Python",
+      "posting_count": 2,
+      "share_pct": 4.1
+    },
+    {
+      "skill": "DAX",
+      "posting_count": 1,
+      "share_pct": 2.0
+    },
+    {
+      "skill": "Power Query",
+      "posting_count": 1,
+      "share_pct": 2.0
+    },
+    {
+      "skill": "SAS",
+      "posting_count": 1,
+      "share_pct": 2.0
+    },
+    {
+      "skill": "PL/SQL",
+      "posting_count": 1,
+      "share_pct": 2.0
+    },
+    {
+      "skill": "PySpark",
+      "posting_count": 1,
+      "share_pct": 2.0
+    },
+    {
+      "skill": "Databricks",
+      "posting_count": 1,
+      "share_pct": 2.0
+    }
+  ],
+  "insights": [
+    {
+      "claim": "SQL and Business Intelligence are the leading technical requirements in the market.",
+      "evidence_count": 5,
+      "confidence": "Low",
+      "rationale": "Evidence count is below 8 postings, requiring careful interpretation of skill prevalence."
+    },
+    {
+      "claim": "Data Science appears as a frequent skill requirement alongside core analytics.",
+      "evidence_count": 4,
+      "confidence": "Low",
+      "rationale": "Thin sample size of 4 postings limits broader statistical certainty."
+    },
+    {
+      "claim": "Salary disclosures are extremely scarce, with only 8.2 percent of total postings providing compensation figures.",
+      "evidence_count": 4,
+      "confidence": "Low",
+      "rationale": "Based on a compensation sample size of 4 out of 49 total postings."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": "INR 1,237,500 - INR 1,687,500 (P25 to P75 range based on available disclosures)",
+    "top_skills_to_lead_with": [
+      "SQL",
+      "Business Intelligence",
+      "Data Science",
+      "Artificial Intelligence",
+      "Power BI",
+      "Python"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "Moderate posting volume combined with very low salary disclosure and a thin compensation sample creates a competitive hiring landscape."
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "postings_analysed": 49,
+    "search_retries_used": 0,
+    "api_warnings": [],
+    "assumptions": [
+      "Salary figures are based on an active disclosure share of 8.2 percent representing 4 reporting postings.",
+      "Skill demand percentages are calculated from the total pool of 49 postings."
+    ]
+  }
+}
