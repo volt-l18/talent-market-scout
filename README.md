@@ -2,6 +2,10 @@
 
 A human-in-the-loop AI agent built with **LangGraph** and **LangChain** that turns a hiring request into an evidence-backed talent market brief (JSON + Markdown).
 
+## Demo Walkthrough
+
+Watch [demo_walkthrough.mp4](demo_walkthrough.mp4) (2m 40s) for a guided walkthrough of the 8-node `StateGraph`, `interrupt()` / `Command(resume=...)` HITL flow, deterministic analytics, and real sample outputs.
+
 ## Graph Architecture
 
 ```text
